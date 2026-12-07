@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://pisces7644-cell.github.io/sitemap.xml
