@@ -10,5 +10,8 @@
     <loc>https://pisces7644-cell.github.io/history.html</loc>
     <priority>0.8</priority>
   </url>
-
+<url>
+  <loc>https://pisces7644-cell.github.io/projects.html</loc>
+  <priority>0.8</priority>
+</url>
 </urlset>
